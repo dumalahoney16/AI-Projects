@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Waste management</title>
+    <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+<h1>Waste Management</h1>
+<form action="/predict" method="post" enctype="multipart/form-data">
+    <label >Image</label><br>
+    <input type="file" name="image" accept="image/*" required><br>
+        <button type="submit">Predict</button>
+</form>
+</body>
+</html>

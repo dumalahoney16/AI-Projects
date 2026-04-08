@@ -1,0 +1,14 @@
+pip install virtualenv
+python -m venv env
+python -m venv envenv\scripts\activate
+
+pip install Django
+django-admin startproject myapp
+cd myapp
+python manage.py runserver
+
+views.py
+
+from Django.http import HttpResponse
+
+def home():
